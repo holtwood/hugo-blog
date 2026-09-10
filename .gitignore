@@ -6,3 +6,6 @@ blogdown
 .DS_Store
 Thumbs.db
 public/
+
+# Hugo 构建锁文件（本地生成，不应入库）
+.hugo_build.lock
